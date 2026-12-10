@@ -7,8 +7,14 @@ My LeetCode practice solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/0001-two-sum) |
+| [2295-replace-elements-in-an-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/0001-two-sum) |
+| [2295-replace-elements-in-an-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
