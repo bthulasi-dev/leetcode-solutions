@@ -30,4 +30,8 @@ My LeetCode practice solutions
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## String
+|  |
+| ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 <!---LeetCode Topics End-->
