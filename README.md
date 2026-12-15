@@ -7,6 +7,7 @@ My LeetCode practice solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/0001-two-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -34,4 +35,16 @@ My LeetCode practice solutions
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
