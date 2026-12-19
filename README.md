@@ -7,6 +7,7 @@ My LeetCode practice solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/0001-two-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -35,6 +36,7 @@ My LeetCode practice solutions
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -47,4 +49,8 @@ My LeetCode practice solutions
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
