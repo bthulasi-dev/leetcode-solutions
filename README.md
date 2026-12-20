@@ -9,6 +9,7 @@ My LeetCode practice solutions
 | [0001-two-sum](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/0001-two-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -53,4 +54,12 @@ My LeetCode practice solutions
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
