@@ -38,6 +38,7 @@ My LeetCode practice solutions
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -62,4 +63,8 @@ My LeetCode practice solutions
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 <!---LeetCode Topics End-->
