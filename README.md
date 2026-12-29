@@ -11,6 +11,7 @@ My LeetCode practice solutions
 | [1992-find-all-groups-of-farmland](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2104-sum-of-subarray-ranges](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
@@ -68,8 +69,25 @@ My LeetCode practice solutions
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Prefix Sum
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bthulasi-dev/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
